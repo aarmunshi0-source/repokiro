@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Rental Market Appraisal</title>
+<style>
+  @page { size: A4; margin: 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    color: #000;
+    background: #fff;
+    margin: 0;
+    font-size: 10.5pt;
+    line-height: 1.4;
+  }
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 14mm 16mm;
+    margin: 0 auto;
+    background: #fff;
+  }
+  /* Header */
+  .header {
+    border-bottom: 2px solid #000;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .brand {
+    font-size: 20pt;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+  .brand small {
+    display: block;
+    font-size: 8pt;
+    font-weight: 400;
+    letter-spacing: 4px;
+    color: #555;
+    margin-top: 2px;
+  }
+  .doc-title {
+    text-align: right;
+    text-transform: uppercase;
+    font-size: 9pt;
+    letter-spacing: 3px;
+    color: #000;
+  }
+  .doc-title strong { display: block; font-size: 12pt; letter-spacing: 4px; }
+
+  /* Meta block */
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    font-size: 9.5pt;
+  }
+  .meta div { line-height: 1.5; }
+  .meta .label {
+    text-transform: uppercase;
+    font-size: 8pt;
+    letter-spacing: 1.5px;
+    color: #555;
+  }
+
+  h2 {
+    font-size: 10.5pt;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 4px;
+    margin: 14px 0 8px;
+  }
+
+  p { margin: 6px 0; text-align: justify; }
+
+  /* Comparable properties table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9pt;
+    margin-top: 4px;
+  }
+  thead th {
+    background: #000;
+    color: #fff;
+    text-align: left;
+    padding: 6px 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 8.5pt;
+  }
+  tbody td {
+    border-bottom: 1px solid #000;
+    padding: 6px 8px;
+    vertical-align: top;
+  }
+  tbody tr:nth-child(even) td { background: #f4f4f4; }
+
+  /* Appraisal opinion box */
+  .opinion {
+    margin: 14px 0;
+    border: 2px solid #000;
+    padding: 12px 14px;
+    text-align: center;
+  }
+  .opinion .label {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 9pt;
+  }
+  .opinion .amount {
+    font-size: 22pt;
+    font-weight: 800;
+    margin-top: 4px;
+  }
+  .opinion .sub {
+    font-size: 8.5pt;
+    color: #555;
+    margin-top: 2px;
+  }
+
+  /* Sign-off */
+  .signoff { margin-top: 18px; font-size: 10pt; }
+  .signoff .name { font-weight: 700; margin-top: 30px; }
+  .signoff .role { font-size: 9pt; color: #333; }
+
+  /* Footer */
+  .footer {
+    border-top: 1px solid #000;
+    margin-top: 18px;
+    padding-top: 6px;
+    font-size: 8pt;
+    color: #555;
+    text-align: center;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER / BRANDING -->
+    <div class="header">
+      <div class="brand">
+        EMPOWER
+        <small>ESTATE AGENT</small>
+      </div>
+      <div class="doc-title">
+        <strong>Rental Appraisal</strong>
+        Market Opinion Report
+      </div>
+    </div>
+
+    <!-- META -->
+    <div class="meta">
+      <div>
+        <span class="label">Prepared For</span><br />
+        [Owner / Client Name]<br />
+        [Address Line]
+      </div>
+      <div>
+        <span class="label">Property Appraised</span><br />
+        [Subject Property Address]<br />
+        [Suburb, State, Postcode]
+      </div>
+      <div>
+        <span class="label">Date</span><br />
+        [DD / MM / YYYY]<br />
+        Ref: [APP-0000]
+      </div>
+    </div>
+
+    <!-- INTRO -->
+    <p>Dear [Owner Name],</p>
+    <p>
+      Thank you for the opportunity to provide a rental market appraisal of the above property.
+      The following opinion has been prepared after a physical inspection and a review of
+      current local rental activity, including properties recently leased that share comparable
+      attributes with the subject property.
+    </p>
+
+    <!-- COMPARABLES -->
+    <h2>Comparable Properties Currently Leased at Market</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:30%">Address</th>
+          <th style="width:18%">Configuration</th>
+          <th style="width:14%">Leased Date</th>
+          <th style="width:14%">Weekly Rent</th>
+          <th>Comments</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>[Comparable Property 1]</td>
+          <td>[Beds / Bath / Car]</td>
+          <td>[DD/MM/YYYY]</td>
+          <td>$[000] p/w</td>
+          <td>[Brief note]</td>
+        </tr>
+        <tr>
+          <td>[Comparable Property 2]</td>
+          <td>[Beds / Bath / Car]</td>
+          <td>[DD/MM/YYYY]</td>
+          <td>$[000] p/w</td>
+          <td>[Brief note]</td>
+        </tr>
+        <tr>
+          <td>[Comparable Property 3]</td>
+          <td>[Beds / Bath / Car]</td>
+          <td>[DD/MM/YYYY]</td>
+          <td>$[000] p/w</td>
+          <td>[Brief note]</td>
+        </tr>
+        <tr>
+          <td>[Comparable Property 4]</td>
+          <td>[Beds / Bath / Car]</td>
+          <td>[DD/MM/YYYY]</td>
+          <td>$[000] p/w</td>
+          <td>[Brief note]</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- OPINION -->
+    <h2>Our Appraisal Opinion</h2>
+    <p>
+      Based on the comparable evidence above and the prevailing rental conditions in the area,
+      it is our considered opinion that the subject property would achieve the following weekly
+      rental in the current market:
+    </p>
+
+    <div class="opinion">
+      <div class="label">Potential Market Rent</div>
+      <div class="amount">$900 per week</div>
+      <div class="sub">Indicative range subject to presentation, timing and market demand</div>
+    </div>
+
+    <!-- DISCLAIMER -->
+    <p style="font-size:8.5pt; color:#333;">
+      Whilst every care has been taken in arriving at the figure above, this letter represents
+      an opinion of a reasonable asking rent only and is not a formal valuation. The opinion is
+      based on current market conditions and may change with movements in the wider rental market.
+      We thank you for the opportunity and assure you of our best attention.
+    </p>
+
+    <!-- SIGN-OFF -->
+    <div class="signoff">
+      Yours sincerely,
+      <div class="name">Sana Ullah</div>
+      <div class="role">Licensed Real Estate Agent &middot; Empower Estate Agent</div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      EMPOWER ESTATE AGENT &nbsp;|&nbsp; ABN 43 604 348 254 &nbsp;|&nbsp; [Phone] &nbsp;|&nbsp; [Email] &nbsp;|&nbsp; [Website]
+    </div>
+
+  </div>
+</body>
+</html>
