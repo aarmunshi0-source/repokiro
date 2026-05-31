@@ -1,0 +1,757 @@
+<!--
+  ============================================================================
+  ESY SUNHOME PRODUCT PAGE  |  NR Electrical and Solar  |  Melbourne
+  ----------------------------------------------------------------------------
+  HOW TO USE IN WORDPRESS:
+  1. Create a new Page (suggested title: "ESY Sunhome Solar Battery Storage").
+  2. Add a single "Custom HTML" block (Block editor) OR switch the Classic
+     editor to the "Text" tab.
+  3. Paste EVERYTHING below this comment (from <section ...> to </section>).
+  4. Publish. All CSS is scoped under .nr-esy-page so it will not clash with
+     your theme.
+
+  NOTES:
+  - Phone:  1300 741 971
+  - Email:  info@nrelectricalandsolar.com.au
+  - Hero image and product images can be swapped via your WP Media Library.
+  - The product cards currently reuse one image; replace each src with the
+    individual ESY Sunhome model image when you have them uploaded.
+  ============================================================================
+-->
+<section class="nr-esy-page">
+  <style>
+    .nr-esy-page {
+      --nr-blue: #00aeef;
+      --nr-black: #050505;
+      --nr-dark: #101820;
+      --nr-light: #f5fbff;
+      --nr-border: #dcecf5;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--nr-dark);
+      line-height: 1.65;
+      background: #ffffff;
+    }
+
+    .nr-esy-page * {
+      box-sizing: border-box;
+    }
+
+    .nr-esy-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 70px 20px;
+    }
+
+    .nr-esy-hero {
+      position: relative;
+      min-height: 680px;
+      border-radius: 28px;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.72) 42%, rgba(0, 0, 0, 0.25) 100%),
+        url("https://nrelectricalandsolar.com.au/wp-content/uploads/2026/05/210a4ff9acd81718edffd50405bf5460.jpg") center/cover no-repeat;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      padding: 70px 46px;
+    }
+
+    .nr-esy-hero-content {
+      max-width: 680px;
+    }
+
+    .nr-esy-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(0, 174, 239, 0.18);
+      color: #ffffff;
+      border: 1px solid rgba(0, 174, 239, 0.55);
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      letter-spacing: 0.2px;
+    }
+
+    .nr-esy-hero h1 {
+      font-size: 54px;
+      line-height: 1.08;
+      margin: 0 0 22px;
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    .nr-esy-hero p {
+      font-size: 19px;
+      color: #eef8ff;
+      margin: 0 0 28px;
+      max-width: 620px;
+    }
+
+    .nr-esy-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .nr-esy-btn {
+      display: inline-block;
+      padding: 15px 24px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 800;
+      transition: 0.2s ease;
+    }
+
+    .nr-esy-btn-primary {
+      background: var(--nr-blue);
+      color: #ffffff;
+      border: 2px solid var(--nr-blue);
+    }
+
+    .nr-esy-btn-primary:hover {
+      background: #009bd6;
+      color: #ffffff;
+    }
+
+    .nr-esy-btn-secondary {
+      background: #ffffff;
+      color: var(--nr-black);
+      border: 2px solid #ffffff;
+    }
+
+    .nr-esy-btn-secondary:hover {
+      background: transparent;
+      color: #ffffff;
+    }
+
+    .nr-esy-trust-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 26px;
+    }
+
+    .nr-esy-trust-card {
+      background: #ffffff;
+      border: 1px solid var(--nr-border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+
+    .nr-esy-trust-card strong {
+      display: block;
+      font-size: 24px;
+      color: var(--nr-blue);
+      margin-bottom: 4px;
+    }
+
+    .nr-esy-section-title {
+      max-width: 820px;
+      margin-bottom: 32px;
+    }
+
+    .nr-esy-section-title.center {
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .nr-esy-kicker {
+      color: var(--nr-blue);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    .nr-esy-section-title h2 {
+      font-size: 40px;
+      line-height: 1.18;
+      margin: 0 0 14px;
+      color: var(--nr-black);
+      font-weight: 800;
+    }
+
+    .nr-esy-section-title p {
+      font-size: 17px;
+      color: #51606b;
+      margin: 0;
+    }
+
+    .nr-esy-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .nr-esy-card {
+      background: #ffffff;
+      border: 1px solid var(--nr-border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.045);
+    }
+
+    .nr-esy-card h3 {
+      color: var(--nr-black);
+      font-size: 22px;
+      margin: 0 0 10px;
+      font-weight: 800;
+    }
+
+    .nr-esy-card p {
+      margin: 0;
+      color: #51606b;
+    }
+
+    .nr-esy-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: rgba(0, 174, 239, 0.12);
+      color: var(--nr-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 22px;
+      margin-bottom: 16px;
+    }
+
+    .nr-esy-highlight {
+      background: var(--nr-light);
+      border: 1px solid var(--nr-border);
+      border-radius: 28px;
+      padding: 52px;
+    }
+
+    .nr-esy-two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .nr-esy-image {
+      width: 100%;
+      border-radius: 24px;
+      display: block;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+      background: #eef7fc;
+    }
+
+    .nr-esy-product-img {
+      width: 100%;
+      max-height: 560px;
+      object-fit: contain;
+      background: #f6fbff;
+      padding: 28px;
+      border-radius: 24px;
+      border: 1px solid var(--nr-border);
+    }
+
+    .nr-esy-list {
+      padding-left: 20px;
+      margin: 18px 0 0;
+    }
+
+    .nr-esy-list li {
+      margin-bottom: 10px;
+    }
+
+    .nr-esy-product-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 26px;
+    }
+
+    .nr-esy-product-card {
+      background: #ffffff;
+      border: 1px solid var(--nr-border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.045);
+    }
+
+    .nr-esy-product-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: contain;
+      background: #f6fbff;
+      padding: 18px;
+      display: block;
+    }
+
+    .nr-esy-product-card-content {
+      padding: 22px;
+    }
+
+    .nr-esy-product-card h3 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      color: var(--nr-black);
+    }
+
+    .nr-esy-product-card p {
+      margin: 0 0 14px;
+      color: #51606b;
+      font-size: 15px;
+    }
+
+    .nr-esy-product-card a {
+      color: var(--nr-blue);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .nr-esy-table-wrap {
+      overflow-x: auto;
+      border-radius: 18px;
+      border: 1px solid var(--nr-border);
+      background: #ffffff;
+      margin-top: 28px;
+    }
+
+    .nr-esy-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 860px;
+    }
+
+    .nr-esy-table th,
+    .nr-esy-table td {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--nr-border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .nr-esy-table th {
+      background: var(--nr-black);
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    .nr-esy-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .nr-esy-table strong {
+      color: var(--nr-black);
+    }
+
+    .nr-esy-note {
+      font-size: 14px;
+      color: #63727c;
+      margin-top: 14px;
+    }
+
+    .nr-esy-cta {
+      background: linear-gradient(135deg, var(--nr-black) 0%, #10212c 58%, var(--nr-blue) 160%);
+      color: #ffffff;
+      border-radius: 28px;
+      padding: 58px 36px;
+      text-align: center;
+    }
+
+    .nr-esy-cta h2 {
+      color: #ffffff;
+      font-size: 40px;
+      line-height: 1.18;
+      margin: 0 0 14px;
+      font-weight: 800;
+    }
+
+    .nr-esy-cta p {
+      color: #eaf8ff;
+      max-width: 760px;
+      margin: 0 auto 24px;
+      font-size: 18px;
+    }
+
+    .nr-esy-contact {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .nr-esy-contact a {
+      color: #ffffff;
+      text-decoration: none;
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 12px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .nr-esy-disclaimer {
+      font-size: 13px;
+      color: #63727c;
+      margin-top: 18px;
+    }
+
+    @media (max-width: 980px) {
+      .nr-esy-hero {
+        min-height: auto;
+        padding: 54px 28px;
+      }
+
+      .nr-esy-hero h1 {
+        font-size: 40px;
+      }
+
+      .nr-esy-grid,
+      .nr-esy-trust-row,
+      .nr-esy-product-tabs,
+      .nr-esy-two-col {
+        grid-template-columns: 1fr;
+      }
+
+      .nr-esy-highlight {
+        padding: 34px 22px;
+      }
+
+      .nr-esy-container {
+        padding: 46px 16px;
+      }
+
+      .nr-esy-section-title h2,
+      .nr-esy-cta h2 {
+        font-size: 31px;
+      }
+    }
+  </style>
+
+  <div class="nr-esy-container">
+    <div class="nr-esy-hero">
+      <div class="nr-esy-hero-content">
+        <span class="nr-esy-badge">NR Electrical &amp; Solar | Authorised ESY Sunhome Reseller &amp; Installer | Melbourne</span>
+
+        <h1>ESY Sunhome Solar Battery Storage Installed Across Melbourne by NR Electrical &amp; Solar</h1>
+
+        <p>
+          NR Electrical &amp; Solar supplies and installs ESY Sunhome all-in-one energy storage systems
+          for homes and businesses across Melbourne and Victoria. Store more of your solar power, cut your
+          reliance on the grid, support backup power needs and manage everything with smart app monitoring.
+        </p>
+
+        <div class="nr-esy-buttons">
+          <a class="nr-esy-btn nr-esy-btn-primary" href="#nr-esy-quote">Request a Quote</a>
+          <a class="nr-esy-btn nr-esy-btn-secondary" href="tel:1300741971">Call 1300 741 971</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nr-esy-trust-row">
+      <div class="nr-esy-trust-card">
+        <strong>5–30kWh</strong>
+        Single-phase expandable battery options
+      </div>
+
+      <div class="nr-esy-trust-card">
+        <strong>10–90kWh+</strong>
+        Three-phase scalable storage options
+      </div>
+
+      <div class="nr-esy-trust-card">
+        <strong>IP66</strong>
+        Selected systems with weather-resistant enclosure
+      </div>
+
+      <div class="nr-esy-trust-card">
+        <strong>10 Years</strong>
+        Selected ESY Sunhome product warranty
+      </div>
+    </div>
+  </div>
+
+  <div class="nr-esy-container">
+    <div class="nr-esy-section-title center">
+      <div class="nr-esy-kicker">Preferred Product Brand</div>
+      <h2>Why NR Electrical &amp; Solar Recommends ESY Sunhome</h2>
+      <p>
+        ESY Sunhome offers all-in-one energy storage systems designed for solar self-consumption,
+        backup support, app-based monitoring, flexible operation modes and future-ready energy control.
+      </p>
+    </div>
+
+    <div class="nr-esy-grid">
+      <div class="nr-esy-card">
+        <div class="nr-esy-icon">1</div>
+        <h3>Solar Battery Storage</h3>
+        <p>
+          Store excess solar energy generated during the day and use it later when your home or business
+          needs power most.
+        </p>
+      </div>
+
+      <div class="nr-esy-card">
+        <div class="nr-esy-icon">2</div>
+        <h3>Smart Monitoring</h3>
+        <p>
+          View grid performance, household load, energy pricing and battery storage information through
+          compatible ESY Sunhome monitoring tools.
+        </p>
+      </div>
+
+      <div class="nr-esy-card">
+        <div class="nr-esy-icon">3</div>
+        <h3>Modular Capacity</h3>
+        <p>
+          Choose a system size to suit your property, then scale selected battery systems as your energy
+          needs grow.
+        </p>
+      </div>
+
+      <div class="nr-esy-card">
+        <div class="nr-esy-icon">4</div>
+        <h3>Backup Power Support</h3>
+        <p>
+          Selected ESY Sunhome systems can support emergency backup operation when installed with the
+          correct backup circuit design.
+        </p>
+      </div>
+
+      <div class="nr-esy-card">
+        <div class="nr-esy-icon">5</div>
+        <h3>VPP Compatible</h3>
+        <p>
+          ESY Sunhome systems are designed with Virtual Power Plant compatibility for future energy
+          participation where available.
+        </p>
+      </div>
+
+      <div class="nr-esy-card">
+        <div class="nr-esy-icon">6</div>
+        <h3>Professional Installation</h3>
+        <p>
+          Our Melbourne-based team can assess, design, install and commission your ESY Sunhome battery
+          system to suit your property requirements.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="nr-esy-container">
+    <div class="nr-esy-highlight">
+      <div class="nr-esy-two-col">
+        <div>
+          <div class="nr-esy-kicker">Featured System</div>
+          <h2>ESY Sunhome HM10 All-in-One ESS</h2>
+          <p>
+            The ESY Sunhome HM10 is a single-phase all-in-one energy storage system designed for
+            higher-power residential applications. It integrates a 10kW inverter with modular battery
+            units and can expand from 5.12kWh to 30.72kWh.
+          </p>
+
+          <ul class="nr-esy-list">
+            <li>10kW single-phase inverter output</li>
+            <li>Expandable 5.12–30.72kWh battery capacity</li>
+            <li>IP66 protection rating</li>
+            <li>Operating temperature range: -25°C to 60°C</li>
+            <li>Smart app monitoring and multiple operating modes</li>
+            <li>10-year selected product warranty</li>
+          </ul>
+
+          <div class="nr-esy-buttons">
+            <a class="nr-esy-btn nr-esy-btn-primary" href="#nr-esy-quote">Get HM10 Quote</a>
+            <a class="nr-esy-btn nr-esy-btn-secondary" href="https://www.esysunhome.com/" target="_blank" rel="noopener">View ESY Product</a>
+          </div>
+        </div>
+
+        <div>
+          <img
+            class="nr-esy-product-img"
+            src="https://nrelectricalandsolar.com.au/wp-content/uploads/2026/05/Hm-10.webp"
+            alt="ESY Sunhome HM10 energy storage system installed by NR Electrical and Solar in Melbourne"
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="nr-esy-container">
+    <div class="nr-esy-section-title center">
+      <div class="nr-esy-kicker">ESY Sunhome Product Range</div>
+      <h2>Residential Energy Storage Options</h2>
+      <p>
+        NR Electrical &amp; Solar can help you choose the right ESY Sunhome system based on your solar size,
+        energy usage, phase configuration, backup needs and future expansion plans.
+      </p>
+    </div>
+
+    <div class="nr-esy-product-tabs">
+      <div class="nr-esy-product-card">
+        <img src="https://nrelectricalandsolar.com.au/wp-content/uploads/2026/05/Hm-10.webp" alt="ESY Sunhome HM5 energy storage system">
+        <div class="nr-esy-product-card-content">
+          <h3>HM5</h3>
+          <p>5kW single-phase all-in-one ESS with expandable 5.12–30.72kWh battery capacity.</p>
+          <a href="https://www.esysunhome.com/" target="_blank" rel="noopener">Learn more</a>
+        </div>
+      </div>
+
+      <div class="nr-esy-product-card">
+        <img src="https://nrelectricalandsolar.com.au/wp-content/uploads/2026/05/Hm-10.webp" alt="ESY Sunhome HM6 energy storage system">
+        <div class="nr-esy-product-card-content">
+          <h3>HM6</h3>
+          <p>6kW single-phase all-in-one ESS with modular battery storage up to 30.72kWh.</p>
+          <a href="https://www.esysunhome.com/" target="_blank" rel="noopener">Learn more</a>
+        </div>
+      </div>
+
+      <div class="nr-esy-product-card">
+        <img src="https://nrelectricalandsolar.com.au/wp-content/uploads/2026/05/Hm-10.webp" alt="ESY Sunhome HM10 energy storage system">
+        <div class="nr-esy-product-card-content">
+          <h3>HM10</h3>
+          <p>10kW single-phase all-in-one ESS for higher-power residential solar battery applications.</p>
+          <a href="https://www.esysunhome.com/" target="_blank" rel="noopener">Learn more</a>
+        </div>
+      </div>
+
+      <div class="nr-esy-product-card">
+        <img src="https://nrelectricalandsolar.com.au/wp-content/uploads/2026/05/Hm-10.webp" alt="ESY Sunhome HM10-H three-phase energy storage system">
+        <div class="nr-esy-product-card-content">
+          <h3>HM10-H</h3>
+          <p>10kW three-phase all-in-one ESS with expandable 10.54–94.86kWh battery capacity.</p>
+          <a href="https://www.esysunhome.com/" target="_blank" rel="noopener">Learn more</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="nr-esy-disclaimer">
+      Image note: the product cards currently use the HM10 image supplied by NR Electrical &amp; Solar.
+      You may replace each image URL with individual ESY Sunhome model images from your WordPress Media Library.
+    </p>
+  </div>
+
+  <div class="nr-esy-container">
+    <div class="nr-esy-highlight">
+      <div class="nr-esy-section-title">
+        <div class="nr-esy-kicker">Technical Specifications</div>
+        <h2>ESY Sunhome Battery System Specifications</h2>
+        <p>
+          Final system selection depends on your property, phase configuration, solar PV size, backup
+          requirements, available installation space and applicable network rules.
+        </p>
+      </div>
+
+      <div class="nr-esy-table-wrap">
+        <table class="nr-esy-table">
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>Phase</th>
+              <th>Max Output Power</th>
+              <th>Expandable Capacity</th>
+              <th>Protection / Warranty</th>
+              <th>Best Suited For</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td><strong>ESY Sunhome HM5</strong></td>
+              <td>Single-phase</td>
+              <td>5kW</td>
+              <td>5.12–30.72kWh</td>
+              <td>IP66 / 10 years</td>
+              <td>Homes wanting reliable solar battery storage with flexible modular capacity.</td>
+            </tr>
+
+            <tr>
+              <td><strong>ESY Sunhome HM6</strong></td>
+              <td>Single-phase</td>
+              <td>6kW</td>
+              <td>5.12–30.72kWh</td>
+              <td>IP66 / 10 years</td>
+              <td>Homes with higher daily energy usage or stronger single-phase output requirements.</td>
+            </tr>
+
+            <tr>
+              <td><strong>ESY Sunhome HM10</strong></td>
+              <td>Single-phase</td>
+              <td>10kW</td>
+              <td>5.12–30.72kWh</td>
+              <td>IP66 / 10 years</td>
+              <td>Larger single-phase homes and customers wanting higher inverter output.</td>
+            </tr>
+
+            <tr>
+              <td><strong>ESY Sunhome HM10-H</strong></td>
+              <td>Three-phase</td>
+              <td>10kW</td>
+              <td>10.54–94.86kWh</td>
+              <td>IP66 / 10 years</td>
+              <td>Three-phase homes, farms, small businesses, EV charging sites and larger properties.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="nr-esy-note">
+        Specifications are based on publicly available ESY Sunhome product information and may vary by
+        model, firmware, installation configuration and official datasheet version. NR Electrical &amp; Solar
+        will confirm final system suitability before installation.
+      </p>
+    </div>
+  </div>
+
+  <div class="nr-esy-container">
+    <div class="nr-esy-two-col">
+      <div>
+        <img
+          class="nr-esy-image"
+          src="https://nrelectricalandsolar.com.au/wp-content/uploads/2026/05/d263ac4cec9ed32bc55b166b98d91575.jpg"
+          alt="NR Electrical and Solar ESY Sunhome battery and solar installation in Melbourne"
+        >
+      </div>
+
+      <div>
+        <div class="nr-esy-kicker">Installation Process</div>
+        <h2>Installed by NR Electrical &amp; Solar</h2>
+        <p>
+          From site assessment to commissioning, our Melbourne team provides a practical installation
+          pathway for ESY Sunhome battery systems.
+        </p>
+
+        <ul class="nr-esy-list">
+          <li><strong>Energy assessment:</strong> We review your energy usage, solar system and battery goals.</li>
+          <li><strong>System recommendation:</strong> We recommend a suitable ESY Sunhome model and battery capacity.</li>
+          <li><strong>Professional installation:</strong> Your system is installed by qualified electrical and solar professionals.</li>
+          <li><strong>Commissioning:</strong> We commission the system and help you understand basic system operation.</li>
+          <li><strong>After-sales support:</strong> We provide local Melbourne support for your installed ESY Sunhome system.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="nr-esy-container" id="nr-esy-quote">
+    <div class="nr-esy-cta">
+      <h2>Get an ESY Sunhome Battery Quote</h2>
+      <p>
+        Speak with NR Electrical &amp; Solar about ESY Sunhome solar battery storage for your Melbourne home,
+        business, farm or three-phase property.
+      </p>
+
+      <div class="nr-esy-buttons" style="justify-content:center;">
+        <a class="nr-esy-btn nr-esy-btn-primary" href="tel:1300741971">Call 1300 741 971</a>
+        <a class="nr-esy-btn nr-esy-btn-secondary" href="mailto:info@nrelectricalandsolar.com.au">Email Us</a>
+      </div>
+
+      <div class="nr-esy-contact">
+        <a href="tel:1300741971">1300 741 971</a>
+        <a href="mailto:info@nrelectricalandsolar.com.au">info@nrelectricalandsolar.com.au</a>
+        <a href="https://www.esysunhome.com/" target="_blank" rel="noopener">View ESY Products</a>
+      </div>
+    </div>
+  </div>
+</section>
